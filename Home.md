@@ -5,3 +5,5 @@
 * [Cray OpenSHMEM-X](Cray-OpenSHMEM-X)
 
 * [Sandia OpenSHMEM (SOS)](Sandia-OpenSHMEM)
+
+* [OpenSHMEM for Epiphany](OpenSHMEM-for-Epiphany)
