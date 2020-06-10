@@ -7,3 +7,5 @@
 * [Sandia OpenSHMEM (SOS)](Sandia-OpenSHMEM)
 
 * [OpenSHMEM for Epiphany](OpenSHMEM-for-Epiphany)
+
+* [OpenSHMEM for Nvidia] (NVSHMEM)
