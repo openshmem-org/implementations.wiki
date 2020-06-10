@@ -1,4 +1,4 @@
-This wiki contains information about OpenSHMEM implementations.  Specifically, we list what we know about the implementations out there, e.g. vendor/implementor, features, documentation.
+This wiki contains information about OpenSHMEM implementations.  Specifically, we list what we know about the implementations out there, e.g. vendor/implementor, features, documentation, and deployment experiences.
 
 * [OSSS-UCX](OSSS-UCX)
 
