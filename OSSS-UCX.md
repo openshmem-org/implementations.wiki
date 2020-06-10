@@ -1,7 +1,7 @@
 # Implementation Overview
 
 |Field                  | Value |
-|-----------------------|--------|
+|:----------------------|:-------|
 |Name:			|OSSS-UCX|
 |Vendor/Implementor:	|OSSS/LANL/SBU|
 |Open Source:		|yes|
