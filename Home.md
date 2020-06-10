@@ -8,4 +8,4 @@
 
 * [OpenSHMEM for Epiphany](OpenSHMEM-for-Epiphany)
 
-* [OpenSHMEM for Nvidia] (NVSHMEM)
+* [OpenSHMEM for Nvidia](NVSHMEM)
