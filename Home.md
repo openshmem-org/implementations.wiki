@@ -1,4 +1,4 @@
-This wiki contains information about OpenSHMEM implementations.  Specifically, we list what we know about the implementations out there, e.g. vendor/implementor, features, documentation, and deployment experiences.
+This wiki contains information about [OpenSHMEM](http://www.openshmem.org/) implementations.  Specifically, we list what we know about the implementations out there, e.g. vendor/implementor, features, supported environments, documentation; and deployment experiences.
 
 * [OSSS-UCX](OSSS-UCX)
 
@@ -13,5 +13,3 @@ This wiki contains information about OpenSHMEM implementations.  Specifically, w
 * [OpenSHMEM for Nvidia](NVSHMEM)
 
 * [OpenSHMEM with OpenMPI](OpenMPI-OpenSHMEM)
-
-* [Mellanox OpenSHMEM](Mellanox HPC-X OpenSHMEM)
