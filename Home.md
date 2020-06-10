@@ -9,3 +9,5 @@
 * [OpenSHMEM for Epiphany](OpenSHMEM-for-Epiphany)
 
 * [OpenSHMEM for Nvidia](NVSHMEM)
+
+* [OpenSHMEM with OpenMPI] (OpenMPI-OpenSHMEM)
