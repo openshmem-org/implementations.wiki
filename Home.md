@@ -1,3 +1,5 @@
+This wiki contains information about OpenSHMEM implementations.  Specifically, we list what we know about the implementations out there, e.g. vendor/implementer, features, documentation.
+
 * [OSSS-UCX](OSSS-UCX)
 
 * [MVAPICH2-X](MVAPICH2-X)
