@@ -10,4 +10,4 @@
 
 * [OpenSHMEM for Nvidia](NVSHMEM)
 
-* [OpenSHMEM with OpenMPI] (OpenMPI-OpenSHMEM)
+* [OpenSHMEM with OpenMPI](OpenMPI-OpenSHMEM)
