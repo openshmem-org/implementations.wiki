@@ -13,3 +13,5 @@ This wiki contains information about OpenSHMEM implementations.  Specifically, w
 * [OpenSHMEM for Nvidia](NVSHMEM)
 
 * [OpenSHMEM with OpenMPI](OpenMPI-OpenSHMEM)
+
+* [Mellanox OpenSHMEM](Mellanox HPC-X OpenSHMEM)
