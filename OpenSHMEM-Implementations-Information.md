@@ -1,2 +1,0 @@
-* [OSSS-UCX](OSSS-UCX)
-
