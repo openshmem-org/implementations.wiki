@@ -16,7 +16,7 @@
 
 # User Installation Experiences
 
-Note that I am showing builds of the stack for completeness.  Some components are already available on various machines and can be left to be discovered by the `configure` scripts.
+Note that I am showing builds of the stack for completeness.  Some components are already available on various machines and can be left to be discovered by the `configure` scripts, for example on Summit, PMIx and UCX are already available for use via `module`.
 
 ## Summit at Oak Ridge
 
