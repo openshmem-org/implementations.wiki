@@ -125,4 +125,104 @@ h22n12: Hello from PE    0 of    4
 
 ## frontera
 
-blah
+### Main Bits
+
+|Component|From|
+|:---|:---|
+|PMIx|https://github.com/openpmix/openpmix
+|PRRTE|https://github.com/openpmix/prrte|
+|UCX|https://github.com/openucx/ucx|
+|OSSS-UCX|https://github.com/openshmem-org/osss-ucx|
+
+### Build
+
+N.B. the configure commands here are all run from a separate build directory created as sibling of the source.  All of these imply `make` and `make install` of course, and also an `autogen` for git-clones.
+
+#### PMIx
+
+```shell
+#!/bin/sh
+
+../pmix-source/configure \
+    --prefix=$HOME/opt/pmix/git \
+    --disable-debug
+```
+
+#### PRRTE
+
+```shell
+#!/bin/sh
+
+../prrte-source/configure \
+    --prefix=$HOME/opt/prrte/git \
+    --with-pmix=$HOME/opt/pmix/git \
+    --disable-debug
+```
+
+#### UCX
+
+```shell
+#!/bin/sh
+
+../source/configure \
+    --prefix=$HOME/opt/ucx/git \
+    --enable-mt \
+    --enable-optimizations \
+    --enable-cma \
+    --without-cuda --without-java
+```
+
+#### OSSS-UCX
+
+```shell
+#!/bin/sh
+
+../source/configure \
+    --prefix=$HOME/opt/osss-ucx \
+    --with-pmix=$HOME/opt/pmix/git \
+    --with-ucx=$HOME/opt/ucx/git
+```
+
+### Test Installation
+
+```shell
+$ PATH=$HOME/opt/prrte/git/bin:$PATH
+$ PATH=$HOME/opt/osss-ucx/bin:$PATH
+
+$ which oshcc
+~/opt/osss-ucx/bin/oshcc
+
+$ osh_info
+# OpenSHMEM Package name:      osss-ucx
+# OpenSHMEM Package version:   1.0
+...
+# Using UCX from:              /home1/01858/arcurtis/opt/ucx/git
+# UCX Build Version:           1.9
+# Using PMIx from:             /home1/01858/arcurtis/opt/pmix/git
+# PMIx Build Version:          4.0.0
+...
+```
+
+### Running Programs
+
+Frontera is SLURM-based.  Can't get the PMIx plugin to play nicely like on stretch.  Can launch interactively with their utility script `idev`.
+
+```shell
+login$ oshcc helloworld.c
+login$ idev -p development -t 0:5:00 -N 2 --ntasks-per-node=2
+... wait for allocation...
+c161-001[3](~/shmem/openshmem-examples/c) oshrun ./a.out
+oshrun:== OSSS-UCX Python-based Launcher ==
+oshrun:init:looking for launcher
+oshrun:init:checking for DVM...
+oshrun:prte:starting DVM
+oshrun:prte:DVM says "DVM ready"
+oshrun:prte:talking with DVM "prte"
+oshrun:running "prun -x 'S{HMEM,MA}_*' ./a.out"
+oshrun:----------------------------------------------------------------------
+c161-001.frontera.tacc.utexas.edu: Hello from PE    0 of    4
+c161-002.frontera.tacc.utexas.edu: Hello from PE    2 of    4
+c161-001.frontera.tacc.utexas.edu: Hello from PE    1 of    4
+c161-002.frontera.tacc.utexas.edu: Hello from PE    3 of    4
+oshrun:prte:killing DVM pid 456269
+```
