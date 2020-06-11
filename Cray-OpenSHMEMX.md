@@ -9,7 +9,7 @@ https://cray-openshmemx.readthedocs.io/en/latest/ provides a complete overview o
 |Vendor/Implementor:	|Cray/HPE|
 |Open Source:		|No|
 |Website:		|https://cray-openshmemx.readthedocs.io|
-|User Guide:		|https://cray-openshmemx.readthedocs.io|
+|User Guide:		|Refer https://cray-openshmemx.readthedocs.io/en/latest/intro_shmem.html#|
 |Version Supported:	|1.4|
 |Release Date:		|Refer https://cray-openshmemx.readthedocs.io/en/latest/release_notes.html|
 |Platforms:		|Refer https://cray-openshmemx.readthedocs.io/en/latest/#system-architectures|
