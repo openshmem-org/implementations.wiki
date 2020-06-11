@@ -16,7 +16,9 @@
 
 # User Installation Experiences
 
-## summit
+Note that I am showing builds of the stack for completeness.  Some components are already available on various machines and can be left to be discovered by the `configure` scripts.
+
+## Summit at Oak Ridge
 
 ### Prereqs Not Installed
 
@@ -123,7 +125,7 @@ h22n12: Hello from PE    0 of    4
 ```
 
 
-## frontera
+## Frontera at TACC
 
 ### Main Bits
 
