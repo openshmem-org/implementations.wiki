@@ -14,4 +14,4 @@ This wiki contains information about [OpenSHMEM](http://www.openshmem.org/) impl
 
 * [OpenSHMEM with OpenMPI](OpenMPI-OpenSHMEM)
 
-* [Mellanox OpenSHMEM](Mellanox HPC-X OpenSHMEM)
+* [Mellanox OpenSHMEM](Mellanox-HPC-X-OpenSHMEM)
