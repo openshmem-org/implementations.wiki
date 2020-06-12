@@ -3,7 +3,7 @@
 |||
 |:----------------------|:-------|
 |Name:			|OSSS-UCX|
-|Vendor/Implementor:	|OSSS/LANL/SBU|
+|Vendor/Implementor:	|OSSS/[LANL](https://www.lanl.gov)/[SBU](https://www.stonybrook.edu/)|
 |Open Source:		|yes|
 |Website:		|https://github.com/openshmem-org/osss-ucx|
 |User Guide:		|https://github.com/openshmem-org/osss-ucx|
@@ -18,7 +18,7 @@
 
 Note that I am showing builds of the stack for completeness.  Some components are already available on various machines and can be left to be discovered by the `configure` scripts, for example on Summit, PMIx and UCX are already available for use via `module`.
 
-## Summit at Oak Ridge
+## [Summit at Oak Ridge](https://www.olcf.ornl.gov/summit/)
 
 ### Prereqs Not Installed
 
@@ -125,7 +125,7 @@ h22n12: Hello from PE    0 of    4
 ```
 
 
-## Frontera at TACC
+## [Frontera at TACC](https://www.tacc.utexas.edu/systems/frontera)
 
 ### Main Bits
 
