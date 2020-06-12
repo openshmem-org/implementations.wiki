@@ -111,7 +111,7 @@ $ osh_info
 
 ### Running Programs
 
-Summit's LSF has the launcher `jsrun` which is PMIx-aware, so we can launch directly.
+Summit's LSF has the launcher `jsrun` which is PMIx-aware, so we can launch directly.  Here I request a 2-node interactive job, then use 2 cores-per-node in my run (to keep the output short).
 
 ```shell
 login$ oshcc helloworld.c
