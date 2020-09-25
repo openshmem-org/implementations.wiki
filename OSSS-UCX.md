@@ -207,8 +207,9 @@ $ osh_info
 Wombat runs SLURM, with the PMIx plugin.  So I can set the environment variable `SLURM_MPI_TYPE` to `pmix`.
 
 ```shell
+login$ export SLURM_MPI_TYPE=pmix
 login$ oshcc helloworld.c
-login$ srun -n 4 --ntasks-per-node=2 ./a.out
+login$ srun -n 4 --ntasks-per-node=2 [or say --mpi=pmix] ./a.out
 wombat8: Hello from PE    2 of    4
 wombat8: Hello from PE    3 of    4
 wombat7: Hello from PE    0 of    4
