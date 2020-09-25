@@ -125,6 +125,96 @@ h22n12: Hello from PE    0 of    4
 ```
 
 
+
+## [Wombat at Oak Ridge](https://www.olcf.ornl.gov/olcf-resources/compute-systems/wombat/)
+
+### Prereqs Not Installed
+
+None.
+
+### Main Bits
+
+|Component|From|Version|
+|:---|:---|:---|
+|PMIx|https://github.com/openpmix/openpmix|git|
+|PRRTE / Open-MPI|not needed, use SLURM directly|
+|UCX|https://github.com/openucx/ucx|
+|OSSS-UCX|https://github.com/openshmem-org/osss-ucx|
+
+### Build
+
+N.B. the configure commands here are all run from a separate build directory created as sibling of the source.  All of these imply `make` and `make install` of course, and also an `autogen` for git-clones.
+
+#### PMIx
+
+```shell
+#!/bin/sh
+
+../pmix-3.1.4-source/configure \
+    --prefix=$HOME/opt/pmix/git \
+    --disable-debug
+```
+
+#### UCX
+
+Some issue with DC being attempted, very noisy.  Have disabled.
+
+```shell
+#!/bin/sh
+
+../source/configure \
+    --prefix=$HOME/opt/ucx/git \
+    --enable-mt \
+    --enable-optimizations \
+    --enable-cma \
+    --without-knem \
+    --without-cuda --without-java \
+    --without-dc
+```
+
+#### OSSS-UCX
+
+```shell
+#!/bin/sh
+
+../source/configure \
+    --prefix=$HOME/opt/osss-ucx \
+    --with-pmix=$HOME/opt/pmix/git \
+    --with-ucx=$HOME/opt/ucx/git
+```
+
+#### Test Installation
+
+```shell
+$ PATH=$HOME/opt/osss-ucx/bin:$PATH
+
+$ which oshcc
+~/opt/osss-ucx/bin/oshcc
+
+$ osh_info
+# OpenSHMEM Package name:      osss-ucx
+# OpenSHMEM Package version:   1.0
+...
+# Using UCX from:              /ccs/home/tonyc/opt/ucx/git
+# UCX Build Version:           1.10
+# Using PMIx from:             /ccs/home/tonyc/opt/pmix/git
+# PMIx Build Version:          git
+...
+```
+
+### Running Programs
+
+Wombat runs SLURM, with the PMIx plugin.  So I can set the environment variable `SLURM_MPI_TYPE` to `pmix`.
+
+```shell
+login$ oshcc helloworld.c
+login$ srun -n 4 --ntasks-per-node=2 ./a.out
+wombat8: Hello from PE    2 of    4
+wombat8: Hello from PE    3 of    4
+wombat7: Hello from PE    0 of    4
+wombat7: Hello from PE    1 of    4
+```
+
 ## [Frontera at TACC](https://www.tacc.utexas.edu/systems/frontera)
 
 ### Main Bits
