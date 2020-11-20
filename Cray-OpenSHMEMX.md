@@ -28,7 +28,7 @@ Cray OpenSHMEMX can be accessed using the modulefiles available in the Cray Prog
 
 ```bash
 module load PrgEnv-gnu
-module load cray-dsmml // load DSMML only on Cray Shasta systems
+module load cray-dsmml // load DSMML only on HPE Cray EX (Shasta) systems
 module load cray-openshmemx
 cc shmem-hello.c -o shmem_hello
 srun -n4 ./shmem_hello
