@@ -1,6 +1,6 @@
 # Implementation Overview
 
-Cray OpenSHMEMX is a proprietary software implementation of the OpenSHMEM standards specification and released as part of the Cray Programming Environment software package. The Cray OpenSHMEMX software stack is available as a standard compliant software package on different architectures of Cray and HPE supercomputer systems.
+Cray OpenSHMEMX is a proprietary software implementation of the OpenSHMEM standards specification and released as part of the HPE Cray Programming Environment software package. The Cray OpenSHMEMX software stack is available as a standard compliant software package on different architectures of HPE supercomputer systems.
 https://cray-openshmemx.readthedocs.io/en/latest/ provides a complete overview of Cray OpenSHMEMX software stack.
 
 |||
@@ -13,7 +13,7 @@ https://cray-openshmemx.readthedocs.io/en/latest/ provides a complete overview o
 |Version Supported:	|1.4|
 |Release Date:		|Refer https://cray-openshmemx.readthedocs.io/en/latest/release_notes.html|
 |Platforms:		|Refer https://cray-openshmemx.readthedocs.io/en/latest/#system-architectures|
-|OS Support:		|Linux, refer Cray XC/Shasta system supported OS|
+|OS Support:		|Linux, refer Cray XC/HPE Cray EX system supported OS|
 |Transports:		|Refer https://cray-openshmemx.readthedocs.io/en/latest/#transport-options|
 |Environment Variables: |Refer https://cray-openshmemx.readthedocs.io/en/latest/intro_shmem.html#environment-variables|
 |SHMEMX support:	|Yes|
